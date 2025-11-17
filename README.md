@@ -160,15 +160,15 @@ Computer Science Senior | Metropolitan State University of Denver
 **Skills**: Python, JavaScript, React, Data Analysis, Product Management, Bilingual (English/Spanish)
 
 **Contact**:
-- LinkedIn: [Add your profile]
-- GitHub: [Add your profile]
+- LinkedIn: www.linkedin.com/in/mjimenez15
+- GitHub: martyj15
 - Email: Available upon request
 
 ## 📄 License
 
 This project is available for educational and portfolio purposes. The dataset used is publicly available.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Dataset: Student Performance Factors
 - Framework: Streamlit community and documentation
