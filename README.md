@@ -173,7 +173,7 @@ This project is available for educational and portfolio purposes. The dataset us
 - Dataset: Student Performance Factors
 - Framework: Streamlit community and documentation
 - Inspiration: SVPG product management principles and UDL accessibility guidelines
-
+- AI Assistance: AI was used throughout this project
 ---
 
 **Built with Streamlit • Data Analysis Portfolio • 2025**
